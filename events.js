@@ -105,6 +105,24 @@ window.canvasCocktailsEvents = [
     ],
     "eventbriteId": "2008044996640",
     "attendanceNotes": "Age requirement: 13+ with Adult. Guests purchasing or consuming alcohol must be 21 or older and present a valid photo ID."
+  },
+  {
+    "title": "Hey Arnold!",
+    "age": "13+ with Adult",
+    "description": "Hey Arnold! The green boombox pulses with sound, as the characters dance in a burst of 90s energy.",
+    "image": new URL("images/06ce4f5f9a7b018d90b9bb0a9b9a74f9.jpg", canvasCocktailsAssetBase).href,
+    "date": "2027-01-15",
+    "link": "https://www.eventbrite.com/e/louisville-paint-and-sip-90s-cartoon-hey-arnold-tickets-2008052156054",
+    "time": "7:30 PM",
+    "timeRange": "7:30 PM to 9:30 PM EST",
+    "priceLabel": "$33.85 per person · Includes Eventbrite fees",
+    "includes": [
+      "🎨 All painting supplies",
+      "📸 Photographer on-site",
+      "🎟️ Entry to surprise raffle"
+    ],
+    "eventbriteId": "2008052156054",
+    "attendanceNotes": "Age requirement: 13+ with Adult. Guests purchasing or consuming alcohol must be 21 or older and present a valid photo ID."
   }
 ].map(event => ({
   ...event,
