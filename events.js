@@ -123,6 +123,24 @@ window.canvasCocktailsEvents = [
     ],
     "eventbriteId": "2008052156054",
     "attendanceNotes": "Age requirement: 13+ with Adult. Guests purchasing or consuming alcohol must be 21 or older and present a valid photo ID."
+  },
+  {
+    "title": "Paint and Sip Louisville | Martin Luther King Jr",
+    "age": "13+ with Adult",
+    "description": "Celebrate MLK Day with a Paint and Sip in Louisville, KY! Honor Dr. King’s legacy through creativity, music, and community.",
+    "image": new URL("images/9ce71625b757063d147e59adf47afd59.jpg", canvasCocktailsAssetBase).href,
+    "date": "2027-01-18",
+    "link": "https://www.eventbrite.com/e/paint-and-sip-louisville-martin-luther-king-jr-tickets-2008076736575",
+    "time": "11:00 AM",
+    "timeRange": "11:00 AM to 1:00 PM EST",
+    "priceLabel": "$33.85 per person · Includes Eventbrite fees",
+    "includes": [
+      "🎨 All painting supplies",
+      "📸 Photographer on-site",
+      "🎟️ Entry to surprise raffle"
+    ],
+    "eventbriteId": "2008076736575",
+    "attendanceNotes": "Age requirement: 13+ with Adult. Guests purchasing or consuming alcohol must be 21 or older and present a valid photo ID."
   }
 ].map(event => ({
   ...event,
