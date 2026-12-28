@@ -125,7 +125,7 @@ window.canvasCocktailsEvents = [
     "attendanceNotes": "Age requirement: 13+ with Adult. Guests purchasing or consuming alcohol must be 21 or older and present a valid photo ID."
   },
   {
-    "title": "Paint and Sip Louisville | Martin Luther King Jr",
+    "title": "Martin Luther King Jr",
     "age": "13+ with Adult",
     "description": "Celebrate MLK Day with a Paint and Sip in Louisville, KY! Honor Dr. King’s legacy through creativity, music, and community.",
     "image": new URL("images/9ce71625b757063d147e59adf47afd59.jpg", canvasCocktailsAssetBase).href,
