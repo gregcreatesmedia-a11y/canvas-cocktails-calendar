@@ -75,6 +75,24 @@ window.canvasCocktailsEvents = [
     "age": "13+ with Adult",
     "description": "Blue skies twist like ribbons, stars shine bright, and snow drifts gently over pine trees.",
     "image": new URL("images/23e2abe76f667ca5b0c34acc6889419b.jpg", canvasCocktailsAssetBase).href,
+    "date": "2026-12-29",
+    "link": "https://www.eventbrite.com/e/paint-and-sip-in-louisville-winter-wonderland-tickets-2008044984604",
+    "time": "7:30 PM",
+    "timeRange": "7:30 PM to 9:30 PM EST",
+    "priceLabel": "35",
+    "includes": [
+      "🎨 All painting supplies",
+      "📸 Photographer on-site",
+      "🎟️ Entry to surprise raffle"
+    ],
+    "eventbriteId": "2008044984604",
+    "attendanceNotes": "Age requirement: 13+ with Adult. Guests purchasing or consuming alcohol must be 21 or older and present a valid photo ID."
+  },
+  {
+    "title": "Winter Wonderland",
+    "age": "13+ with Adult",
+    "description": "Blue skies twist like ribbons, stars shine bright, and snow drifts gently over pine trees.",
+    "image": new URL("images/23e2abe76f667ca5b0c34acc6889419b.jpg", canvasCocktailsAssetBase).href,
     "date": "2026-12-30",
     "link": "https://www.eventbrite.com/e/paint-and-sip-in-louisville-winter-wonderland-tickets-2008044996640",
     "time": "7:30 PM",

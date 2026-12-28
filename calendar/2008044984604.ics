@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Canvas and Cocktails//Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2008044984604@canvasandcocktailslou.com
+DTSTAMP:20261228T151036Z
+DTSTART:20261230T003000Z
+DTEND:20261230T023000Z
+SUMMARY:Winter Wonderland
+LOCATION:Canvas & Cocktails\, 2804 Crums Lane\, Louisville\, KY 40216
+DESCRIPTION:Please arrive 15 minutes early. Drinks sold separately. Keep yo
+ ur Eventbrite confirmation email for your tickets.
+URL:https://www.eventbrite.com/e/2008044984604
+END:VEVENT
+END:VCALENDAR
