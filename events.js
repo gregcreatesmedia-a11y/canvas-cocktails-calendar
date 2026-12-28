@@ -129,10 +129,10 @@ window.canvasCocktailsEvents = [
     "age": "13+ with Adult",
     "description": "Celebrate MLK Day with a Paint and Sip in Louisville, KY! Honor Dr. King’s legacy through creativity, music, and community.",
     "image": new URL("images/9ce71625b757063d147e59adf47afd59.jpg", canvasCocktailsAssetBase).href,
-    "date": "2027-01-18",
+    "date": "2027-01-17",
     "link": "https://www.eventbrite.com/e/paint-and-sip-louisville-martin-luther-king-jr-tickets-2008076736575",
-    "time": "11:00 AM",
-    "timeRange": "11:00 AM to 1:00 PM EST",
+    "time": "1:00 PM",
+    "timeRange": "1:00 PM to 3:00 PM EST",
     "priceLabel": "$33.85 per person · Includes Eventbrite fees",
     "includes": [
       "🎨 All painting supplies",
