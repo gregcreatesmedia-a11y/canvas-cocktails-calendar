@@ -73,7 +73,7 @@ window.canvasCocktailsEvents = [
   {
     "title": "Winter Wonderland",
     "age": "13+ with Adult",
-    "description": "Blue skies twist like ribbons, stars shine bright, and snow drifts gently over pine trees.",
+    "description": "Wrap up the year with a Paint and Sip in Louisville, KY! Paint a swirling blue sky filled with golden stars above snow-covered hills and evergreens.",
     "image": new URL("images/23e2abe76f667ca5b0c34acc6889419b.jpg", canvasCocktailsAssetBase).href,
     "date": "2026-12-29",
     "link": "https://www.eventbrite.com/e/paint-and-sip-in-louisville-winter-wonderland-tickets-2008044984604",
@@ -91,7 +91,7 @@ window.canvasCocktailsEvents = [
   {
     "title": "Winter Wonderland",
     "age": "13+ with Adult",
-    "description": "Blue skies twist like ribbons, stars shine bright, and snow drifts gently over pine trees.",
+    "description": "Wrap up the year with a Paint and Sip in Louisville, KY! Paint a swirling blue sky filled with golden stars above snow-covered hills and evergreens.",
     "image": new URL("images/23e2abe76f667ca5b0c34acc6889419b.jpg", canvasCocktailsAssetBase).href,
     "date": "2026-12-30",
     "link": "https://www.eventbrite.com/e/paint-and-sip-in-louisville-winter-wonderland-tickets-2008044996640",
@@ -109,7 +109,7 @@ window.canvasCocktailsEvents = [
   {
     "title": "Hey Arnold!",
     "age": "13+ with Adult",
-    "description": "Hey Arnold! The green boombox pulses with sound, as the characters dance in a burst of 90s energy.",
+    "description": "Rewind to the ’90s with a Paint and Sip in Louisville, KY! Paint Arnold and Gerald dancing to the beat of their green boombox.",
     "image": new URL("images/06ce4f5f9a7b018d90b9bb0a9b9a74f9.jpg", canvasCocktailsAssetBase).href,
     "date": "2027-01-15",
     "link": "https://www.eventbrite.com/e/louisville-paint-and-sip-90s-cartoon-hey-arnold-tickets-2008052156054",
