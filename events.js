@@ -79,7 +79,7 @@ window.canvasCocktailsEvents = [
     "link": "https://www.eventbrite.com/e/paint-and-sip-in-louisville-winter-wonderland-tickets-2008044984604",
     "time": "7:30 PM",
     "timeRange": "7:30 PM to 9:30 PM EST",
-    "priceLabel": "35",
+    "priceLabel": "$30 per person",
     "includes": [
       "🎨 All painting supplies",
       "📸 Photographer on-site",
@@ -97,7 +97,7 @@ window.canvasCocktailsEvents = [
     "link": "https://www.eventbrite.com/e/paint-and-sip-in-louisville-winter-wonderland-tickets-2008044996640",
     "time": "7:30 PM",
     "timeRange": "7:30 PM to 9:30 PM EST",
-    "priceLabel": "35",
+    "priceLabel": "$30 per person",
     "includes": [
       "🎨 All painting supplies",
       "📸 Photographer on-site",
