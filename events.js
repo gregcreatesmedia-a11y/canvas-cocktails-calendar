@@ -3,78 +3,90 @@
 var canvasCocktailsAssetBase = new URL('.', document.currentScript.src);
 window.canvasCocktailsEvents = [
   {
-    date: "2026-10-23",
-    title: "BoOo! Paint and Sip",
-    time: "6:00 PM",
-    timeRange: "6:00 PM to 8:00 PM EDT",
-    // General Admission total verified in Eventbrite checkout October 13, 2026.
-    priceLabel: "$33.85 per person · Includes Eventbrite fees",
-    image: new URL("images/booo.jpg", canvasCocktailsAssetBase).href,
-    description: "A playful ghost rises from a glowing pumpkin on Halloween night.",
-    includes: [
+    "date": "2026-10-23",
+    "title": "BoOo! Paint and Sip",
+    "time": "6:00 PM",
+    "timeRange": "6:00 PM to 8:00 PM EDT",
+    "priceLabel": "$33.85 per person · Includes Eventbrite fees",
+    "image": new URL("images/booo.jpg", canvasCocktailsAssetBase).href,
+    "description": "A playful ghost rises from a glowing pumpkin on Halloween night.",
+    "includes": [
       "🎨 All Painting supplies",
       "📸 A Photographer on-site capturing your night",
       "🎟️ Entry to Surprise Raffle"
     ],
-    age: "13+ with Adult",
-    eventbriteId: "2003269917249",
-    link: "https://www.eventbrite.com/e/2003269917249?aff=oddtdtcreator"
+    "age": "13+ with Adult",
+    "eventbriteId": "2003269917249",
+    "link": "https://www.eventbrite.com/e/2003269917249?aff=oddtdtcreator"
   },
   {
-    date: "2026-10-23",
-    title: "Witches Brew Paint and Sip",
-    time: "9:00 PM",
-    timeRange: "9:00 PM to 11:00 PM EDT",
-    // General Admission total verified in Eventbrite checkout October 13, 2026.
-    priceLabel: "$33.85 per person · Includes Eventbrite fees",
-    image: new URL("images/witches-brew.jpg", canvasCocktailsAssetBase).href,
-    description: "A bubbly brew with a witch’s mischievous twist.",
-    includes: [
+    "date": "2026-10-23",
+    "title": "Witches Brew Paint and Sip",
+    "time": "9:00 PM",
+    "timeRange": "9:00 PM to 11:00 PM EDT",
+    "priceLabel": "$33.85 per person · Includes Eventbrite fees",
+    "image": new URL("images/witches-brew.jpg", canvasCocktailsAssetBase).href,
+    "description": "A bubbly brew with a witch’s mischievous twist.",
+    "includes": [
       "🎨 All Painting supplies",
       "📸 A Photographer on-site capturing your night",
       "🎟️ Entry to Surprise Raffle"
     ],
-    age: "13+ with Adult",
-    eventbriteId: "2003269938312",
-    link: "https://www.eventbrite.com/e/witches-brew-paint-and-sip-tickets-2003269938312?aff=oddtdtcreator"
+    "age": "13+ with Adult",
+    "eventbriteId": "2003269938312",
+    "link": "https://www.eventbrite.com/e/witches-brew-paint-and-sip-tickets-2003269938312?aff=oddtdtcreator"
   },
-  
-{
-  date: "2026-10-25",
-  title: "BoOo! Paint and Sip",
-  time: "3:00 PM",
-    timeRange: "3:00 PM to 5:00 PM EDT",
-    // General Admission total verified in Eventbrite checkout October 13, 2026.
-    priceLabel: "$33.85 per person · Includes Eventbrite fees",
-  image: new URL("images/booo.jpg", canvasCocktailsAssetBase).href,
-  description: "A playful ghost rises from a glowing pumpkin on Halloween night.",
-  includes: [
-    "🎨 All painting supplies",
-    "📸 Photographer on-site",
-    "🎟️ Entry to surprise raffle"
-  ],
-  age: "13+ with Adult",
-  eventbriteId: "2003269932294",
-  link: "https://www.eventbrite.com/e/2003269932294?aff=oddtdtcreator"
-},
-
   {
-    date: "2026-10-25",
-    title: "Monster Mood Paint and Sip",
-    time: "7:00 PM",
-    timeRange: "7:00 PM to 9:00 PM EDT",
-    // General Admission total verified in Eventbrite checkout October 13, 2026.
-    priceLabel: "$33.85 per person · Includes Eventbrite fees",
-    image: new URL("images/monster-mood.jpg", canvasCocktailsAssetBase).href,
-    description: "Frankenstein comes to life with bold colors and Halloween attitude.",
-    includes: [
+    "date": "2026-10-25",
+    "title": "BoOo! Paint and Sip",
+    "time": "3:00 PM",
+    "timeRange": "3:00 PM to 5:00 PM EDT",
+    "priceLabel": "$33.85 per person · Includes Eventbrite fees",
+    "image": new URL("images/booo.jpg", canvasCocktailsAssetBase).href,
+    "description": "A playful ghost rises from a glowing pumpkin on Halloween night.",
+    "includes": [
+      "🎨 All painting supplies",
+      "📸 Photographer on-site",
+      "🎟️ Entry to surprise raffle"
+    ],
+    "age": "13+ with Adult",
+    "eventbriteId": "2003269932294",
+    "link": "https://www.eventbrite.com/e/2003269932294?aff=oddtdtcreator"
+  },
+  {
+    "date": "2026-10-25",
+    "title": "Monster Mood Paint and Sip",
+    "time": "7:00 PM",
+    "timeRange": "7:00 PM to 9:00 PM EDT",
+    "priceLabel": "$33.85 per person · Includes Eventbrite fees",
+    "image": new URL("images/monster-mood.jpg", canvasCocktailsAssetBase).href,
+    "description": "Frankenstein comes to life with bold colors and Halloween attitude.",
+    "includes": [
       "🎨 All Painting supplies",
       "📸 A Photographer on-site capturing your night",
       "🎟️ Entry to Surprise Raffle"
     ],
-    age: "13+ with Adult",
-    eventbriteId: "2003269946336",
-    link: "https://www.eventbrite.com/e/2003269946336?aff=oddtdtcreator"
+    "age": "13+ with Adult",
+    "eventbriteId": "2003269946336",
+    "link": "https://www.eventbrite.com/e/2003269946336?aff=oddtdtcreator"
+  },
+  {
+    "title": "Winter Wonderland",
+    "age": "13+ with Adult",
+    "description": "Blue skies twist like ribbons, stars shine bright, and snow drifts gently over pine trees.",
+    "image": new URL("images/23e2abe76f667ca5b0c34acc6889419b.jpg", canvasCocktailsAssetBase).href,
+    "date": "2026-12-30",
+    "link": "https://www.eventbrite.com/e/paint-and-sip-in-louisville-winter-wonderland-tickets-2008044996640",
+    "time": "7:30 PM",
+    "timeRange": "7:30 PM to 9:30 PM EST",
+    "priceLabel": "35",
+    "includes": [
+      "🎨 All painting supplies",
+      "📸 Photographer on-site",
+      "🎟️ Entry to surprise raffle"
+    ],
+    "eventbriteId": "2008044996640",
+    "attendanceNotes": "Age requirement: 13+ with Adult. Guests purchasing or consuming alcohol must be 21 or older and present a valid photo ID."
   }
 ].map(event => ({
   ...event,
@@ -84,7 +96,7 @@ window.canvasCocktailsEvents = [
   directionsURL: "https://www.google.com/maps/search/?api=1&query=2804+Crums+Lane%2C+Louisville%2C+KY+40216",
   arrivalNote: "Please arrive 15 minutes early.",
   // Copied from each Eventbrite overview, verified October 12, 2026.
-  attendanceNotes: "Guests ages 13 and up are welcome. Anyone under 18 must be accompanied by an adult. Guests purchasing or consuming alcohol must be 21 or older and present a valid photo ID."
+  attendanceNotes: event.attendanceNotes ?? "Guests ages 13 and up are welcome. Anyone under 18 must be accompanied by an adult. Guests purchasing or consuming alcohol must be 21 or older and present a valid photo ID."
 }));
 
 /* Carrd may execute its inline preview before this external file loads.
